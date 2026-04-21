@@ -1,0 +1,12 @@
+# Secret keys — never push these!
+.env
+
+# Virtual environment — too large
+jobbot_env/
+
+# Generated files
+cover_letters/
+applications.json
+feedback_memory.json
+__pycache__/
+*.pyc

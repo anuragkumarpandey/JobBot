@@ -1,0 +1,31 @@
+full_name: Anurag Kumar Pandey
+email: anurag11122003@gmail.com
+phone: +49 15563312651
+address: Martin-Luther-Ring 38, 98574 Schmalkalden
+city: Schmalkalden
+country: Germany
+linkedin: linkedin.com/in/anurag-pandey
+github: github.com/anuragkumarpandey
+nationality: Nepalese
+languages: Nepali (Native), Hindi (Native), English (Fluent), German (B2/C1)
+current_title: Computer Science Student
+years_of_experience: 2
+availability: immediately
+preferred_location: Remote or Germany
+salary_expectation: negotiable
+highest_degree: Bachelor in progress
+university: Hochschule Schmalkalden
+graduation_year: 2028
+field_of_study: Informatik (Computer Science)
+work_permit: yes
+driving_license: no
+date_of_birth: 2003
+profile_summary: Computer Science student at Hochschule Schmalkalden with hands-on experience in retail, customer service, and teaching. Combines technical skills in Java, Python, SQL, and web development with strong communication and teamwork abilities. Seeking entry-level opportunities in sales, consulting, digital marketing, or IT.
+profile_summary_de: Informatikstudent an der Hochschule Schmalkalden mit praktischer Erfahrung im Einzelhandel, Kundenservice und Unterrichten. Kombiniert technische Kenntnisse in Java, Python und SQL mit starken Kommunikations- und Teamfähigkeiten. Suche nach einer Werkstudenten- oder Einstiegsposition im Bereich Vertrieb, Beratung oder IT.
+skills: Java, Python, SQL, Git, GitHub, HTML, CSS, JavaScript, Matlab, MS Office, Excel, WordPress, Arduino, C++
+soft_skills: Communication, Teamwork, Customer Service, Consulting, Fast Learner, Digital Tools
+current_employer: Woolworth Zella-Mehlis
+current_role: Vertriebsassistenz
+job_type: part-time, full-time, working student
+job_type_de: Werkstudent, Teilzeit, Vollzeit
+current_title_de: Informatikstudent
